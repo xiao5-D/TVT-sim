@@ -17,13 +17,13 @@ The implementation includes:
   - Simulink
   
 ## File Structure
-- run_truck_sim_all.m              % Main script for collision avoidance simulation
-- plot_truck_trajectories.m        % Script for plotting motion trajectories
-- plot_truck_comparison.m          % Comparison plot: single-region APF, dual-region APF and the proposed method
-- truck_simulink_APF_single.slx    % Simulink model for single-region APF
-- truck_simulink_APF_dual.slx      % Simulink model for dual-region APF
-- truck_simulink.slx               % Simulink model for the proposed method
-- figures/                         % Folder for simulation output figures
+├── run_truck_sim_all.m              % Main script for collision avoidance simulation
+├── plot_truck_trajectories.m        % Script for plotting motion trajectories
+├── plot_truck_comparison.m          % Comparison plot: single-region APF, dual-region APF and the proposed method
+├── truck_simulink_APF_single.slx    % Simulink model for single-region APF
+├── truck_simulink_APF_dual.slx      % Simulink model for dual-region APF
+├── truck_simulink.slx               % Simulink model for the proposed method
+└── figures/                         % Folder for simulation output figures
 
 ## How to Run
 1. Clone or download this repository to your local machine

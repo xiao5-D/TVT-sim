@@ -135,7 +135,7 @@ dualAPF.ka_self = 1e-6;
 dualAPF.thetalim = 1.3;
 dualAPF.philim = 2.5;
 
-out_apf_dual = runModel(modelFolder, 'truck_simulink_apf_dual', dualAPF);
+out_apf_dual = runModel(modelFolder, 'truck_simulink_APF_dual', dualAPF);
 exportOutputs(out_apf_dual, '');
 
 %% 三组仿真结束后，自动显示并保存完整参考轨迹与实际轨迹
